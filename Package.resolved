@@ -1,13 +1,13 @@
 {
-  "originHash" : "20076a601409be3e853c23bfbf291884dc63aaf3cefb796f6d0d742b3c468db9",
+  "originHash" : "2d5ed242ce736f0d7f0a08122e03b77a770abcd3b55a7002c6f3b70ad5e3cdd6",
   "pins" : [
     {
       "identity" : "swift-parsing",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/pointfreeco/swift-parsing",
       "state" : {
-        "revision" : "d3ca6f0f049606124d0f6a414e7fdb7b77f45452",
-        "version" : "0.15.2"
+        "revision" : "4ddf6648590ed9980355ca12a051feae97153532",
+        "version" : "0.16.0"
       }
     }
   ],

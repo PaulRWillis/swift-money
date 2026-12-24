@@ -37,7 +37,7 @@ let package = Package(
         // Dev-only, reached by CLDRPluralParsing alone. No library product depends on it, so a
         // consumer of SwiftMoney never resolves it. No traits: its default one parses enums through
         // CasePaths, which nothing here needs and which would pull in swift-syntax to build.
-        .package(url: "https://github.com/pointfreeco/swift-parsing", .upToNextMinor(from: "0.15.2"), traits: []),
+        .package(url: "https://github.com/pointfreeco/swift-parsing", .upToNextMinor(from: "0.16.0"), traits: []),
     ],
     targets: [
         .target(
